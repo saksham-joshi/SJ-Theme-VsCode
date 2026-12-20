@@ -2,12 +2,13 @@
 
 # 🩵 SJ-Theme-VsCode 🩷
 
-### A beautiful azure-theme VsCode extension, easy for eyes and psychologically relaxing.
+### Four dark themes for Visual Studio Code
 
 <img src="images/sj-theme-rounded-logo.png" width="200" alt="SJ Theme Logo">
 
 <br/>
 
+![Afterglow](https://img.shields.io/badge/Afterglow-%23c0a4ff-c0a4ff?style=for-the-badge)
 ![Theme Color](https://img.shields.io/badge/Azure_Theme-%2324aedd-24aedd?style=for-the-badge)
 ![Theme Color](https://img.shields.io/badge/Cyberpunk_Theme-%23FF2DAA-FF2DAA?style=for-the-badge)
 ![Theme Color](https://img.shields.io/badge/Purple_Goddess_Theme-%238f80cd-8f80cd?style=for-the-badge)
@@ -24,6 +25,9 @@
 ## 📸 Preview
 
 <div align="center">
+
+#### 🍑 SJ Afterglow 💜
+![Preview 5](images/preview5.png)
 
 #### 💜 SJ Purple Goddess 💛
 ![Preview 2](images/preview4.png)
@@ -45,6 +49,7 @@
 | Property | Value |
 |----------|-------|
 | **Type** | Dark Theme |
+| **SJ Afterglow** | `#181520` · `#c0a4ff` · `#ffa4cd` · `#ffb69c` |
 | **Azure Theme** | `#24aedd` |
 | **Cyberpunk Theme** | `#ff2daa` |
 | **Purple Goddess Theme** | `#8f80cd` |
